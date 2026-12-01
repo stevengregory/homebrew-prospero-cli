@@ -1,29 +1,29 @@
 class Prospero < Formula
   desc "Book tracker for humans and agents"
   homepage "https://prospero.study"
-  version "0.2.4"
+  version "0.2.5"
 
   on_macos do
     on_arm do
-      url "https://downloads.prospero.study/cli/0.2.4/prospero-darwin-arm64.tar.gz"
-      sha256 "f667fbb60951e1c44c484959833d1e271d338674d27bdef40beb432ab0f9cca7"
+      url "https://downloads.prospero.study/cli/0.2.5/prospero-darwin-arm64.tar.gz"
+      sha256 "8b098c8c4854717c1b51eb76a9ec47289b71a37cffcdc7ec0e01b30921aa01c0"
     end
 
     on_intel do
-      url "https://downloads.prospero.study/cli/0.2.4/prospero-darwin-amd64.tar.gz"
-      sha256 "de373ec266a59dac4d76556c7fec03d85e6546bcbdfeb99eda5ebf7f35915b48"
+      url "https://downloads.prospero.study/cli/0.2.5/prospero-darwin-amd64.tar.gz"
+      sha256 "f1bdc951460f609ebaacb0d858774fe728df51c946686c256a3135e1ba8267e1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.prospero.study/cli/0.2.4/prospero-linux-arm64.tar.gz"
-      sha256 "44decd73a9ff69f262e8a477782d85ab97003bb9a159dfbffc977ba81bd48d83"
+      url "https://downloads.prospero.study/cli/0.2.5/prospero-linux-arm64.tar.gz"
+      sha256 "4676d17754571a24329cd4c316f8c07afd8a0036a453f2d9b6ee7786bf88c941"
     end
 
     on_intel do
-      url "https://downloads.prospero.study/cli/0.2.4/prospero-linux-amd64.tar.gz"
-      sha256 "03ad9291b25258a9cdeb531e0a9ca5d7b60223baf92fed80ff88c267d5af7e82"
+      url "https://downloads.prospero.study/cli/0.2.5/prospero-linux-amd64.tar.gz"
+      sha256 "6c79944043ddb74273cacea6bfe14f6f104147353e23af06137438ba365cae26"
     end
   end
 
